@@ -1,5 +1,5 @@
 Title: Top 10 des meilleurs cadeaux pour un amateur de jeux de société
-Date: 2026-07-17
+Date: 2026-07-18
 Category: Cadeaux
 Slug: top-10-cadeaux-amateur-jeux-societe
 Summary: 10 idées de jeux de société à offrir en cadeau, du plus accessible au plus stratégique, avec le nombre de joueurs et la durée de partie.
@@ -16,7 +16,7 @@ Un jeu de cartes rapide et coloré, parfait pour une première approche du jeu d
 - **Joueurs** : 2 à 5 joueurs
 - **Durée** : 15 min
 - **Prix indicatif** : 10-15 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Sushi+Go+jeu+de+cartes&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Sushi+Go+jeu+de+cartes&tag=lirthieu-21)
 
 ## 2. Just One
 
@@ -25,7 +25,7 @@ Un jeu coopératif où toute la table gagne ou perd ensemble. Idéal pour les gr
 - **Joueurs** : 3 à 7 joueurs
 - **Durée** : 20 min
 - **Prix indicatif** : 20-25 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Just+One+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Just+One+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 3. Dixit
 
@@ -34,7 +34,7 @@ Un jeu d'ambiance basé sur des illustrations oniriques et l'interprétation. Fo
 - **Joueurs** : 3 à 6 joueurs
 - **Durée** : 30 min
 - **Prix indicatif** : 30-35 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Dixit+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Dixit+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 4. Codenames
 
@@ -43,7 +43,7 @@ Un jeu d'ambiance par équipes autour des indices et des déductions. Excellent 
 - **Joueurs** : 4 à 8 joueurs
 - **Durée** : 15-30 min
 - **Prix indicatif** : 20-25 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Codenames+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Codenames+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 5. Carcassonne
 
@@ -52,7 +52,7 @@ Un classique où l'on construit un paysage médiéval tuile après tuile. Simple
 - **Joueurs** : 2 à 5 joueurs
 - **Durée** : 35 min
 - **Prix indicatif** : 30-35 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Carcassonne+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Carcassonne+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 6. Azul
 
@@ -61,7 +61,7 @@ Un jeu de pose de tuiles au matériel superbe, primé Jeu de l'Année en Allemag
 - **Joueurs** : 2 à 4 joueurs
 - **Durée** : 40 min
 - **Prix indicatif** : 35-40 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Azul+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Azul+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 7. Splendor
 
@@ -70,7 +70,7 @@ Un jeu de gestion de ressources épuré, rapide à comprendre. Un bon pont entre
 - **Joueurs** : 2 à 4 joueurs
 - **Durée** : 30 min
 - **Prix indicatif** : 25-30 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Splendor+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Splendor+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 8. 7 Wonders
 
@@ -79,7 +79,7 @@ Un jeu de cartes en draft où l'on développe une civilisation antique. Se joue 
 - **Joueurs** : 3 à 7 joueurs
 - **Durée** : 30 min
 - **Prix indicatif** : 35-40 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=7+Wonders+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=7+Wonders+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 9. Catan
 
@@ -88,7 +88,7 @@ Le jeu qui a popularisé le jeu de société moderne en Occident. Négociation, 
 - **Joueurs** : 3 à 4 joueurs
 - **Durée** : 60-90 min
 - **Prix indicatif** : 40-45 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Catan+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Catan+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## 10. Terraforming Mars
 
@@ -97,7 +97,7 @@ Pour l'amateur confirmé qui veut un jeu de stratégie ambitieux : coloniser et 
 - **Joueurs** : 1 à 5 joueurs
 - **Durée** : 120 min
 - **Prix indicatif** : 45-55 €
-- [Voir sur Amazon](https://www.amazon.fr/s?k=Terraforming+Mars+jeu+de+soci%C3%A9t%C3%A9&tag=TON-TAG-AMAZON-21)
+- [Voir sur Amazon](https://www.amazon.fr/s?k=Terraforming+Mars+jeu+de+soci%C3%A9t%C3%A9&tag=lirthieu-21)
 
 ## En résumé
 

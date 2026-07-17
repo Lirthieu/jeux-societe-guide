@@ -19,7 +19,7 @@ Chaque article suit la structure :
   - conclusion
 """
 
-AMAZON_TAG_PLACEHOLDER = "TON-TAG-AMAZON-21"  # à remplacer une fois inscrit à Amazon Partenaires
+AMAZON_TAG_PLACEHOLDER = "lirthieu-21"
 
 
 def amazon_search_url(query, tag=AMAZON_TAG_PLACEHOLDER):
