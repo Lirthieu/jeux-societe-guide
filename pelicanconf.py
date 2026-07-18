@@ -6,6 +6,7 @@ SITEURL = ""
 
 PATH = "content"
 ARTICLE_PATHS = ["articles"]
+THEME = "theme"
 
 TIMEZONE = "Europe/Paris"
 DEFAULT_LANG = "fr"
